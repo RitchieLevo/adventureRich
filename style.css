@@ -1,0 +1,134 @@
+@import url('https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'IM Fell English', Georgia, serif;
+    color: #d4b483;
+    text-align: center;
+    background: #0d0600;
+    margin: 0;
+    padding: 2rem 1rem;
+    min-height: 100vh;
+}
+
+#game {
+    max-width: 500px;
+    margin: auto;
+    background: #120900;
+    border: 1px solid #7a5c2e;
+    outline: 3px solid #3a2200;
+    outline-offset: 4px;
+    padding: 1.5rem;
+}
+
+#game h1 {
+    font-size: 1.4rem;
+    color: #c8913a;
+    margin: 0 0 1.25rem;
+    letter-spacing: 0.08em;
+    border-bottom: 1px solid #3a2200;
+    padding-bottom: 0.75rem;
+}
+
+#game h1::before,
+#game h1::after {
+    content: " ✦ ";
+    color: #7a5c2e;
+    font-size: 0.8em;
+}
+
+/* --- Contenido --- */
+#content {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#content p {
+    margin: 0;
+    line-height: 1.7;
+    font-size: 0.9rem;
+    font-style: italic;
+    color: #c8a96e;
+}
+
+#content img {
+    width: 100%;
+    display: block;
+    border: 1px solid #3a2200;
+}
+
+/* --- Input --- */
+#content input {
+    background: #0d0600;
+    border: 1px solid #5a3e18;
+    color: #d4b483;
+    padding: 9px 13px;
+    font-size: 0.875rem;
+    font-family: 'IM Fell English', Georgia, serif;
+    width: 100%;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+#content input:focus {
+    border-color: #c8913a;
+}
+
+#content input::placeholder {
+    color: #4a3520;
+    font-style: italic;
+}
+
+/* --- Botones --- */
+#content button {
+    background: transparent;
+    border: 1px solid #7a5c2e;
+    color: #c8913a;
+    padding: 9px 20px;
+    font-family: 'IM Fell English', Georgia, serif;
+    font-size: 0.875rem;
+    cursor: pointer;
+    letter-spacing: 0.05em;
+    transition: background 0.15s, color 0.15s, border-color 0.15s;
+}
+
+#content button::before { content: "⟨ "; opacity: 0.5; font-size: 0.8em; }
+#content button::after  { content: " ⟩"; opacity: 0.5; font-size: 0.8em; }
+
+#content button:hover {
+    background: #2a1500;
+    color: #e8b84b;
+    border-color: #c8913a;
+}
+
+#content button:active {
+    transform: scale(0.97);
+}
+
+/* --- Barra de estado --- */
+.estado {
+    background: #0d0600;
+    border: 1px solid #3a2200;
+    padding: 7px 14px;
+    font-size: 0.82rem;
+    color: #7a6040;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.estado span {
+    color: #c8913a;
+}
+
+/* --- Ornamento decorativo --- */
+.ornamento {
+    color: #5a3e18;
+    letter-spacing: 0.3em;
+    font-size: 0.75rem;
+    margin: 2px 0;
+}
